@@ -1,0 +1,38 @@
+name: Daily snapshot
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # every day at 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Download DB-IP Lite databases (CC BY 4.0)
+        run: |
+          mkdir -p geo
+          for kind in country asn; do
+            for m in "$(date -u +%Y-%m)" "$(date -u -d '-1 month' +%Y-%m)"; do
+              if curl -fsSL "https://download.db-ip.com/free/dbip-${kind}-lite-${m}.mmdb.gz" -o "geo/${kind}.gz"; then
+                gunzip -c "geo/${kind}.gz" > "geo/dbip-${kind}-lite-${m}.mmdb" && break
+              fi
+            done
+          done
+          ls -la geo
+      - run: python monitor.py
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Snapshot $(date -u +%Y-%m-%d)"
+          git push
