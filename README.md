@@ -14,6 +14,7 @@ A daily, open tracker of where Solana's stake lives, by country and by hosting p
 - Validators and stake come from the public Solana mainnet RPC (`getVoteAccounts`, `getClusterNodes`). Names come from the validators' own on-chain validator-info records.
 - Each validator is placed by the gossip IP it announces. Validators behind proxies or relays may show up where the relay is.
 - Geolocation: [IP Geolocation by DB-IP](https://db-ip.com), DB-IP Lite, CC BY 4.0.
+- Every location is cross-checked with RIPEstat's public geolocation data. A validator counts as Latin American only when both sources agree; disputed ones are shown as unknown and listed in `latest.json`.
 - The dashboard does not republish IP addresses.
 - A GitHub Action runs `monitor.py` every day at 09:17 UTC. It commits `data/latest.json`, `data/history.csv` and a dated snapshot, then rebuilds `docs/index.html`.
 

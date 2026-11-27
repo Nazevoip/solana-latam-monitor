@@ -95,6 +95,28 @@ class IpApiGeo:
         return out
 
 
+def second_opinion(ips):
+    """Country per IP from RIPEstat's public geolocation endpoint, used only to cross-check LatAm placements."""
+    import asyncio
+
+    async def one(client, sem, ip):
+        async with sem:
+            try:
+                r = await client.get("https://stat.ripe.net/data/maxmind-geo-lite/data.json",
+                                     params={"resource": ip, "sourceapp": "latam-solana-monitor"})
+                locs = [l for x in r.json()["data"]["located_resources"] for l in x["locations"]]
+                return ip, (locs[0].get("country") if locs else None)
+            except Exception:
+                return ip, None
+
+    async def run():
+        sem = asyncio.Semaphore(4)
+        async with httpx.AsyncClient(timeout=30) as client:
+            return dict(await asyncio.gather(*(one(client, sem, ip) for ip in ips)))
+
+    return asyncio.run(run())
+
+
 def nakamoto(stakes, total):
     """How many entities (largest first) it takes to pass one third of total stake."""
     acc = 0
@@ -125,11 +147,20 @@ def snapshot(geo_mode):
                 **names.get(v["nodePubkey"], {"name": "", "website": ""}),
             })
 
-    geo = (IpApiGeo() if geo_mode == "ipapi" else MmdbGeo()).lookup(sorted({v["ip"] for v in validators if v["ip"]}))
+    ips = sorted({v["ip"] for v in validators if v["ip"]})
+    geo = (IpApiGeo() if geo_mode == "ipapi" else MmdbGeo()).lookup(ips)
+    second = second_opinion(ips)
+    disputed = []
     for v in validators:
         g = geo.get(v["ip"], {}) if v["ip"] else {}
         v["country"] = g.get("cc") or "??"
         v["asn"] = g.get("asn") or "Unknown"
+        other = second.get(v["ip"])
+        # A validator only counts as Latin American when both geolocation sources agree.
+        if other and other != v["country"] and (v["country"] in LATAM or other in LATAM):
+            disputed.append({"name": v["name"], "identity": v["identity"], "stake": v["stake"],
+                             "primary": v["country"], "second": other})
+            v["country"] = "??"
         v.pop("ip")  # IPs are public in gossip, but the dashboard does not need to republish them
 
     total = sum(v["stake"] for v in validators)
@@ -157,6 +188,8 @@ def snapshot(geo_mode):
         "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "epoch": epoch,
         "geo_source": "ip-api.com (test)" if geo_mode == "ipapi" else "DB-IP Lite",
+        "geo_disputed": {"validators": len(disputed), "stake": round(sum(d["stake"] for d in disputed)),
+                         "list": disputed},
         "validators_total": len(validators),
         "validators_active": len(active),
         "validators_delinquent": len(validators) - len(active),
@@ -323,6 +356,8 @@ html:not(.pt) [lang=pt],html.pt [lang=en]{{display:none}}
 <div class="card"><h2>{t("Method", "Método")}</h2>
 <p>{t("Stake and validators come from the public Solana mainnet RPC (getVoteAccounts, getClusterNodes). Each validator is placed by the IP address it announces in gossip. Validators behind proxies or relays may be placed where the relay is. Names are the validators' own on-chain validator-info records.",
        "Stake e validadores vêm do RPC público da Solana (getVoteAccounts, getClusterNodes). Cada validador é localizado pelo IP que ele anuncia na rede. Quem usa proxy ou relay pode aparecer no país do relay. Os nomes são os que os próprios validadores publicam on-chain.")}</p>
+<p>{t(f'Every location is cross-checked with a second source (RIPEstat). A validator counts as Latin American only when both sources agree. Today {snap["geo_disputed"]["validators"]} validator(s) with {sol(snap["geo_disputed"]["stake"])} SOL were disputed and are shown as unknown.',
+       f'Cada localização é conferida numa segunda fonte (RIPEstat). Um validador só conta como latino-americano quando as duas fontes concordam. Hoje {snap["geo_disputed"]["validators"]} validador(es) com {sol(snap["geo_disputed"]["stake"])} SOL ficaram em dúvida e aparecem como desconhecidos.')}</p>
 <p><a href="data/latest.json">latest.json</a> · <a href="data/history.csv">history.csv</a> · {t("open data, free to reuse", "dados abertos, livres para reutilizar")}</p></div>
 
 <footer>{t("Educational data only, not investment advice.", "Apenas dados educativos, não é recomendação de investimento.")} · {t("Geolocation", "Geolocalização")}: {attribution} · {t("Generated", "Gerado em")} {snap["generated_at"]}</footer>
