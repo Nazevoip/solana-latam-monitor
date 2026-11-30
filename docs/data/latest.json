@@ -1,264 +1,264 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-29 17:46 UTC",
- "epoch": 1100,
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30 22:29 UTC",
+ "epoch": 1101,
  "geo_source": "DB-IP Lite",
  "geo_disputed": {
   "validators": 4,
-  "stake": 2446825,
+  "stake": 2507296,
   "list": [
-   {
-    "name": "Dragon Trust Stake",
-    "identity": "3BeharBd3j4sKQp7Qze27JLQLd9AEEwGTX9TC7dXYSNw",
-    "stake": 131062.995175826,
-    "primary": "MX",
-    "second": "US"
-   },
    {
     "name": "JitoSOL Prime",
     "identity": "jzDsimGW1g8esbD1Kr2oRvr9X573XS2zQd7AsYJ1to5",
-    "stake": 2004143.198632365,
+    "stake": 2065562.767555691,
     "primary": "BR",
-    "second": "US"
-   },
-   {
-    "name": "Bernardo Beacon",
-    "identity": "EydLxzdWfD434DDxZYXkTcajvK5VKH7p6CofEDCRUkJ4",
-    "stake": 169571.456368343,
-    "primary": "MX",
     "second": "US"
    },
    {
     "name": "Fast Runner",
     "identity": "6qwYjs5vCSEKaTMBbHinnW8fvdGj1r8cpzPoAV1EHKsw",
-    "stake": 142047.408826083,
+    "stake": 141603.562847731,
+    "primary": "MX",
+    "second": "US"
+   },
+   {
+    "name": "Bernardo Beacon",
+    "identity": "EydLxzdWfD434DDxZYXkTcajvK5VKH7p6CofEDCRUkJ4",
+    "stake": 169450.352330824,
+    "primary": "MX",
+    "second": "US"
+   },
+   {
+    "name": "Dragon Trust Stake",
+    "identity": "3BeharBd3j4sKQp7Qze27JLQLd9AEEwGTX9TC7dXYSNw",
+    "stake": 130679.770437911,
     "primary": "MX",
     "second": "US"
    }
   ]
  },
- "validators_total": 670,
- "validators_active": 652,
- "validators_delinquent": 18,
- "stake_total": 424119684,
- "nakamoto_validators": 18,
+ "validators_total": 673,
+ "validators_active": 648,
+ "validators_delinquent": 25,
+ "stake_total": 424590317,
+ "nakamoto_validators": 17,
  "nakamoto_countries": 1,
  "nakamoto_providers": 2,
  "countries": [
   {
    "cc": "DE",
-   "stake": 153086513,
-   "share": 0.36095120902229477,
-   "validators": 181,
+   "stake": 151501450,
+   "share": 0.3568179573087089,
+   "validators": 175,
    "latam": false
   },
   {
    "cc": "NL",
-   "stake": 81020135,
-   "share": 0.19103130007459962,
-   "validators": 119,
+   "stake": 80484975,
+   "share": 0.1895591393984494,
+   "validators": 118,
    "latam": false
   },
   {
    "cc": "US",
-   "stake": 56079257,
-   "share": 0.13222507547868056,
-   "validators": 110,
+   "stake": 56452002,
+   "share": 0.13295640555558585,
+   "validators": 112,
    "latam": false
   },
   {
    "cc": "GB",
-   "stake": 35118358,
-   "share": 0.08280294255385978,
-   "validators": 25,
+   "stake": 35309917,
+   "share": 0.08316232322968731,
+   "validators": 24,
    "latam": false
   },
   {
    "cc": "JP",
-   "stake": 20505156,
-   "share": 0.04834757096028771,
-   "validators": 47,
+   "stake": 20263312,
+   "share": 0.047724384866121766,
+   "validators": 46,
    "latam": false
   },
   {
    "cc": "LT",
-   "stake": 20166920,
-   "share": 0.04755006877263663,
+   "stake": 20167168,
+   "share": 0.047497946372982026,
    "validators": 17,
    "latam": false
   },
   {
    "cc": "SG",
-   "stake": 15074557,
-   "share": 0.03554316832944705,
-   "validators": 41,
+   "stake": 15392889,
+   "share": 0.036253509462699854,
+   "validators": 43,
    "latam": false
   },
   {
    "cc": "IE",
-   "stake": 10461678,
-   "share": 0.02466680640904285,
+   "stake": 10464496,
+   "share": 0.02464610022375044,
    "validators": 8,
    "latam": false
   },
   {
    "cc": "SE",
-   "stake": 9226144,
-   "share": 0.02175363381575907,
+   "stake": 9225266,
+   "share": 0.021727452894143677,
    "validators": 13,
    "latam": false
   },
   {
+   "cc": "??",
+   "stake": 4744103,
+   "share": 0.011173366433473669,
+   "validators": 23,
+   "latam": false
+  },
+  {
    "cc": "HK",
-   "stake": 2993176,
-   "share": 0.007057384798635169,
+   "stake": 2979084,
+   "share": 0.007016373797813041,
    "validators": 17,
    "latam": false
   },
   {
    "cc": "KR",
-   "stake": 2930509,
-   "share": 0.006909627438944382,
+   "stake": 2932007,
+   "share": 0.006905496628256973,
    "validators": 1,
    "latam": false
   },
   {
-   "cc": "??",
-   "stake": 2792183,
-   "share": 0.0065834786837434,
-   "validators": 15,
-   "latam": false
-  },
-  {
    "cc": "CA",
-   "stake": 2421423,
-   "share": 0.00570929154909572,
+   "stake": 2434852,
+   "share": 0.00573459208482188,
    "validators": 12,
    "latam": false
   },
   {
    "cc": "FR",
-   "stake": 2271598,
-   "share": 0.005356030612283249,
+   "stake": 2269558,
+   "share": 0.0053452881781052486,
    "validators": 11,
    "latam": false
   },
   {
    "cc": "BR",
-   "stake": 1679860,
-   "share": 0.003960815188705074,
+   "stake": 1679928,
+   "share": 0.00395658490136084,
    "validators": 13,
    "latam": true
   },
   {
    "cc": "BG",
-   "stake": 1235116,
-   "share": 0.0029121872936667113,
+   "stake": 1234871,
+   "share": 0.002908382770078591,
    "validators": 3,
    "latam": false
   },
   {
    "cc": "KY",
-   "stake": 1216808,
-   "share": 0.0028690209403138614,
+   "stake": 1217155,
+   "share": 0.0028666581974407784,
    "validators": 3,
    "latam": false
   },
   {
    "cc": "PL",
-   "stake": 1158383,
-   "share": 0.0027312633723479453,
+   "stake": 1160881,
+   "share": 0.0027341207396184195,
    "validators": 6,
    "latam": false
   },
   {
    "cc": "NO",
-   "stake": 1116957,
-   "share": 0.002633588864906732,
+   "stake": 1132726,
+   "share": 0.0026678099329647442,
    "validators": 6,
    "latam": false
   },
   {
    "cc": "SK",
-   "stake": 1022045,
-   "share": 0.0024098026656413354,
+   "stake": 1017989,
+   "share": 0.0023975793000029252,
    "validators": 3,
    "latam": false
   },
   {
    "cc": "RO",
-   "stake": 533805,
-   "share": 0.0012586181159027288,
+   "stake": 513207,
+   "share": 0.0012087111643662354,
    "validators": 3,
    "latam": false
   },
   {
    "cc": "UA",
-   "stake": 290548,
-   "share": 0.0006850619498704933,
+   "stake": 293791,
+   "share": 0.0006919398215491959,
    "validators": 2,
    "latam": false
   },
   {
    "cc": "ES",
-   "stake": 287994,
-   "share": 0.0006790400823547865,
+   "stake": 289690,
+   "share": 0.0006822802795416696,
    "validators": 2,
    "latam": false
   },
   {
    "cc": "AL",
-   "stake": 267309,
-   "share": 0.0006302677510151164,
+   "stake": 266768,
+   "share": 0.0006282944908730976,
    "validators": 2,
    "latam": false
   },
   {
    "cc": "AT",
-   "stake": 223112,
-   "share": 0.0005260578989055934,
+   "stake": 222763,
+   "share": 0.0005246530091220734,
    "validators": 2,
    "latam": false
   },
   {
    "cc": "AR",
-   "stake": 207536,
-   "share": 0.0004893333787626204,
+   "stake": 207421,
+   "share": 0.0004885199338252744,
    "validators": 1,
    "latam": true
   },
   {
-   "cc": "RU",
-   "stake": 196376,
-   "share": 0.000463020781138611,
-   "validators": 2,
-   "latam": false
-  },
-  {
    "cc": "LV",
-   "stake": 195356,
-   "share": 0.0004606146267436877,
+   "stake": 196533,
+   "share": 0.0004628757139469979,
    "validators": 1,
    "latam": false
   },
   {
+   "cc": "RU",
+   "stake": 196001,
+   "share": 0.0004616244923865145,
+   "validators": 2,
+   "latam": false
+  },
+  {
    "cc": "LU",
-   "stake": 164313,
-   "share": 0.00038742244263948204,
+   "stake": 163004,
+   "share": 0.0003839086472593438,
    "validators": 1,
    "latam": false
   },
   {
    "cc": "MX",
-   "stake": 122487,
-   "share": 0.00028880322963128834,
+   "stake": 122435,
+   "share": 0.00028836072222825364,
    "validators": 1,
    "latam": true
   },
   {
    "cc": "FI",
-   "stake": 54072,
-   "share": 0.00012749291814422522,
+   "stake": 54076,
+   "share": 0.00012735944883494988,
    "validators": 2,
    "latam": false
   }
@@ -266,119 +266,119 @@
  "providers": [
   {
    "asn": "AS20326 TeraSwitch Networks Inc.",
-   "stake": 112016158,
-   "share": 0.26411449893979144
+   "stake": 112538496,
+   "share": 0.2650519616812867
   },
   {
    "asn": "AS396356 Latitude.sh",
-   "stake": 43136748,
-   "share": 0.10170890344143525
+   "stake": 42481513,
+   "share": 0.1000529479459185
   },
   {
    "asn": "AS395201 Allnodes Inc",
-   "stake": 35835915,
-   "share": 0.08449481682274752
+   "stake": 34379544,
+   "share": 0.0809710982188018
   },
   {
    "asn": "AS16276 OVH SAS",
-   "stake": 25179175,
-   "share": 0.05936808806833899
+   "stake": 25202123,
+   "share": 0.05935632889339876
   },
   {
    "asn": "AS7979 Servers.com, Inc.",
-   "stake": 21437312,
-   "share": 0.05054543130398621
+   "stake": 21476181,
+   "share": 0.05058094955573796
   },
   {
    "asn": "AS16125 UAB Cherry Servers",
-   "stake": 20166920,
-   "share": 0.04755006877263663
+   "stake": 20167168,
+   "share": 0.047497946372982026
   },
   {
    "asn": "AS1072 Payward, Inc.",
-   "stake": 13654961,
-   "share": 0.032196008324689905
+   "stake": 13668620,
+   "share": 0.03219249054860642
   },
   {
    "asn": "AS213896 UAB Cherry Servers",
-   "stake": 13594734,
-   "share": 0.0320540044391669
+   "stake": 13585195,
+   "share": 0.031996008016231405
   },
   {
    "asn": "AS14618 Amazon.com, Inc.",
-   "stake": 12438404,
-   "share": 0.02932758055724192
+   "stake": 12444055,
+   "share": 0.02930838226370974
   },
   {
    "asn": "AS59642 UAB Cherry Servers",
-   "stake": 12303744,
-   "share": 0.029010075151879505
+   "stake": 11888257,
+   "share": 0.027999360747089672
   },
   {
    "asn": "AS400963 Galaxy Digital LP",
-   "stake": 11240937,
-   "share": 0.02650416182110552
-  },
-  {
-   "asn": "AS214159 UAB Cherry Servers",
-   "stake": 9226144,
-   "share": 0.02175363381575907
-  },
-  {
-   "asn": "AS262287 Maxihost LTDA",
-   "stake": 9085962,
-   "share": 0.021423108132689495
+   "stake": 11636613,
+   "share": 0.02740668471635689
   },
   {
    "asn": "Unknown",
-   "stake": 8912377,
-   "share": 0.0210138251121193
+   "stake": 10844415,
+   "share": 0.02554089116142982
+  },
+  {
+   "asn": "AS214159 UAB Cherry Servers",
+   "stake": 9225266,
+   "share": 0.021727452894143677
+  },
+  {
+   "asn": "AS262287 Maxihost LTDA",
+   "stake": 9080361,
+   "share": 0.021386171298007454
   },
   {
    "asn": "AS60068 Datacamp Limited",
-   "stake": 7920905,
-   "share": 0.018676106875453177
+   "stake": 7927850,
+   "share": 0.01867176435893976
   }
  ],
  "latam": {
   "validators": 15,
-  "stake": 2009883,
-  "share": 0.004738951797098982,
+  "stake": 2009784,
+  "share": 0.004733465557414368,
   "in_top100": 0,
   "by_country": [
    {
     "cc": "BR",
     "name": "Brazil",
     "validators": 13,
-    "stake": 1679859.684253694,
-    "share": 0.003960815188705074
+    "stake": 1679927.637566679,
+    "share": 0.00395658490136084
    },
    {
     "cc": "AR",
     "name": "Argentina",
     "validators": 1,
-    "stake": 207535.917729025,
-    "share": 0.0004893333787626204
+    "stake": 207420.833571158,
+    "share": 0.0004885199338252744
    },
    {
     "cc": "MX",
     "name": "Mexico",
     "validators": 1,
-    "stake": 122487.13434632,
-    "share": 0.00028880322963128834
+    "stake": 122435.17046565,
+    "share": 0.00028836072222825364
    }
   ],
   "list": [
    {
-    "rank": 271,
+    "rank": 270,
     "name": "ReFi Hub",
     "website": "https://www.refihub.io/",
     "identity": "ReFiqMfGnc7tW8WQtFFcJRPZSDAWDBnAsdoFYF2QnfR",
     "vote": "ReFiSbuMcV8PMYcpvm9RmHDhF9HR3qyxsHZgf359NUx",
     "country": "AR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 207535.917729025,
-    "share": 0.0004893333787626204,
+    "stake": 207420.833571158,
+    "share": 0.0004885199338252744,
     "commission": 5,
     "status": "active"
    },
@@ -390,47 +390,47 @@
     "vote": "PineDoC593nrX16W8ZLWfF5Evb6otv7fRfZMLjPAHe3",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 190659.843814296,
-    "share": 0.0004495425494965057,
+    "stake": 190568.152599813,
+    "share": 0.0004488283056934476,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 327,
+    "rank": 326,
     "name": "Latitude.sh",
     "website": "https://www.latitude.sh",
     "identity": "c3rtoMCHSbFrLRTAdw4iRowKSn4BrDtvSPbuyJwkHwx",
     "vote": "AuBB9st3RqhHBkzZgBSm6SVnHZNJQSHeBWCSkik4bzdA",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 170604.024811272,
-    "share": 0.0004022544377132952,
+    "stake": 170625.046386286,
+    "share": 0.0004018580724725869,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 328,
+    "rank": 327,
     "name": "Jaguar",
     "website": "https://jagpool.xyz",
     "identity": "jagBNeXYncnn1hzwSq1JJ16XhWTgQ7DCFVqndSJZ6vT",
     "vote": "jag77EXci8uf5uGmKE5izaYvxBCS5H9U2rxWYh8BUUf",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 169988.271557424,
-    "share": 0.0004008025992870286,
+    "stake": 169927.034726552,
+    "share": 0.00040021410738021087,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 331,
+    "rank": 329,
     "name": "capy",
     "website": "",
     "identity": "capyS1jerxhFp1RehdWRG6kbWi8bnWF3fkEG2RGLsQf",
     "vote": "capyZmRCkNE34ifDrRdfLtDB4Fi58rtLa94H9nU5z7n",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 169136.07006116,
-    "share": 0.00039879325727955057,
+    "stake": 169027.681640029,
+    "share": 0.000398095940642813,
     "commission": 5,
     "status": "active"
    },
@@ -442,99 +442,99 @@
     "vote": "STBRgoYTmMwukhcBVjGpg3A4R9HBsrWo82wJgiBukaW",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 137586.766416697,
-    "share": 0.00032440551987541534,
+    "stake": 137586.411573782,
+    "share": 0.00032404509961735616,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 396,
+    "rank": 395,
     "name": "Gotas",
     "website": "https://gotas.social/",
     "identity": "gotasRuLTuJNZDtLHmaDJpEUjCWZqkHcuwbLhkgCwCX",
     "vote": "Gotas1PRPrkqqSNm1ZKcn8Tpx9qL8krSQzTZ5DPKzkFX",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 134551.930157401,
-    "share": 0.00031724990702052805,
+    "stake": 134399.026463213,
+    "share": 0.0003165381335306701,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 408,
+    "rank": 405,
     "name": "Cloak",
     "website": "https://www.cloak.ag/",
     "identity": "CARBN9PY1Qej1aCg4885pfoYH8EHfjWuMy59pVa48ky",
     "vote": "CarbnAxSfvsBdp6otKtoUa8XmUaX9PcsGq6R2WqZMuw2",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 129525.143726494,
-    "share": 0.0003053976242182544,
+    "stake": 129674.776799023,
+    "share": 0.00030541152636402583,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 427,
-    "name": "MAS DeFi",
-    "website": "https://masdefi.io/",
-    "identity": "mastWEbKEMjvBCd1uaUBpNjWcfSPhXMWnH9tTrgzn1g",
-    "vote": "masvNDXtxVVMrYSV84RMry97JyHXAFcdfTZJ5VzpSYR",
-    "country": "MX",
-    "asn": "AS20473 The Constant Company, LLC",
-    "stake": 122487.13434632,
-    "share": 0.00028880322963128834,
-    "commission": 5,
-    "status": "active"
-   },
-   {
-    "rank": 430,
+    "rank": 425,
     "name": "Famous Foxes",
     "website": "https://famousfoxes.com/",
     "identity": "FoXyHJXdQGK2eHoTjSAzHq4hzxWdJvpGgyzrtPS9eAk",
     "vote": "FoXyNdpkiQBsWgrYER43PcZ5rcpzMk8jGxN3NyEx5dmB",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 121684.137266968,
-    "share": 0.00028690990302895593,
+    "stake": 122533.08596038,
+    "share": 0.0002885913339280642,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 431,
+    "rank": 426,
+    "name": "MAS DeFi",
+    "website": "https://masdefi.io/",
+    "identity": "mastWEbKEMjvBCd1uaUBpNjWcfSPhXMWnH9tTrgzn1g",
+    "vote": "masvNDXtxVVMrYSV84RMry97JyHXAFcdfTZJ5VzpSYR",
+    "country": "MX",
+    "asn": "AS20473 The Constant Company, LLC",
+    "stake": 122435.17046565,
+    "share": 0.00028836072222825364,
+    "commission": 5,
+    "status": "active"
+   },
+   {
+    "rank": 430,
     "name": "ABREU Foundation",
     "website": "https://x.com/AbreuFndn",
     "identity": "ABREU5YkQcfpDZymoQ97iGUgQcfgjctWUUxEMfumiPdV",
     "vote": "ABREUtpzkkMiPHrBebpsYDU3mubtSohjDKZbyRoTJLae",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 121426.4098335,
-    "share": 0.0002863022268387392,
+    "stake": 121336.548774543,
+    "share": 0.0002857732357805411,
     "commission": 5,
-    "status": "active"
+    "status": "delinquent"
    },
    {
-    "rank": 486,
+    "rank": 482,
     "name": "mallow",
     "website": "https://mallow.art",
     "identity": "mALL2W6DUgDDtcyurC9v5YTF2CMMeuRwPBkf6tEoG3y",
     "vote": "mALLoAbdQrgsnm7kWJyPrhcQcmxfT73t8DaqEkpZNd6",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 99383.501285846,
-    "share": 0.00023432890561603668,
+    "stake": 99272.346072322,
+    "share": 0.00023380737170402516,
     "commission": 5,
-    "status": "active"
+    "status": "delinquent"
    },
    {
-    "rank": 518,
+    "rank": 517,
     "name": "The Mindfolk",
     "website": "https://mindfolk.xyz/",
     "identity": "MFLKSo4XDfrBf4FByx76zYM2dXSWcigag7ec2bCHTR4",
     "vote": "MFLKX9vSfWXa4ZcVVpp4GF64ZbNUiX9EjSqtqNMdFXB",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 85878.030091945,
-    "share": 0.00020248536776770325,
+    "stake": 85793.365380123,
+    "share": 0.00020206152128767225,
     "commission": 5,
     "status": "active"
    },
@@ -546,21 +546,21 @@
     "vote": "Sa1HXZsn2u6p2dMLZGhfxtsRw7Jo32hF15yBghWJsCz",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 75210.482984381,
-    "share": 0.0001773331583266882,
+    "stake": 75136.450133211,
+    "share": 0.00017696223187893987,
     "commission": 5,
     "status": "active"
    },
    {
-    "rank": 544,
+    "rank": 542,
     "name": "Yield Lab",
     "website": "https://www.yldlab.xyz",
     "identity": "DefiihS7gLkj6xLjjhcr87bFuwpVVNYpeNBaBeFe56CY",
     "vote": "Defi89YpAhk3Gst1Jpsi3Nhj7yCu5HropESh37SQ2v9g",
     "country": "BR",
     "asn": "AS396356 Latitude.sh",
-    "stake": 74225.07224631,
-    "share": 0.00017500973223637237,
+    "stake": 74047.711057402,
+    "share": 0.0001743980210804873,
     "commission": 5,
     "status": "active"
    }
