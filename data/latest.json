@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15 06:35 UTC",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16 04:18 UTC",
  "epoch": 1115,
  "geo_source": "DB-IP Lite",
  "geo_disputed": {
@@ -38,8 +38,8 @@
   ]
  },
  "validators_total": 682,
- "validators_active": 636,
- "validators_delinquent": 46,
+ "validators_active": 633,
+ "validators_delinquent": 49,
  "stake_total": 414872773,
  "nakamoto_validators": 18,
  "nakamoto_countries": 2,
@@ -47,30 +47,30 @@
  "countries": [
   {
    "cc": "DE",
-   "stake": 133546699,
-   "share": 0.3218979588159444,
+   "stake": 134069789,
+   "share": 0.3231588046539602,
    "validators": 170,
    "latam": false
   },
   {
    "cc": "NL",
-   "stake": 90203266,
-   "share": 0.21742392406207317,
+   "stake": 88967717,
+   "share": 0.21444578409381834,
    "validators": 118,
    "latam": false
   },
   {
    "cc": "US",
-   "stake": 57693423,
-   "share": 0.13906292825639585,
+   "stake": 58705483,
+   "share": 0.14150237555927203,
    "validators": 120,
    "latam": false
   },
   {
    "cc": "GB",
-   "stake": 34437361,
-   "share": 0.0830070411109562,
-   "validators": 26,
+   "stake": 34598621,
+   "share": 0.08339573888412805,
+   "validators": 27,
    "latam": false
   },
   {
@@ -89,9 +89,9 @@
   },
   {
    "cc": "SG",
-   "stake": 15117995,
-   "share": 0.036440075275769625,
-   "validators": 41,
+   "stake": 14590544,
+   "share": 0.035168718597418505,
+   "validators": 40,
    "latam": false
   },
   {
@@ -116,17 +116,17 @@
    "latam": false
   },
   {
+   "cc": "??",
+   "stake": 3133943,
+   "share": 0.007553986726096094,
+   "validators": 39,
+   "latam": false
+  },
+  {
    "cc": "KR",
    "stake": 3001507,
    "share": 0.007234764969441449,
    "validators": 1,
-   "latam": false
-  },
-  {
-   "cc": "??",
-   "stake": 2978271,
-   "share": 0.007178757780037935,
-   "validators": 38,
    "latam": false
   },
   {
@@ -179,18 +179,18 @@
    "latam": false
   },
   {
-   "cc": "BR",
-   "stake": 580564,
-   "share": 0.001399379213847749,
-   "validators": 4,
-   "latam": true
-  },
-  {
    "cc": "RO",
    "stake": 498262,
    "share": 0.001200998977019991,
    "validators": 3,
    "latam": false
+  },
+  {
+   "cc": "BR",
+   "stake": 491482,
+   "share": 0.001184656000331811,
+   "validators": 3,
+   "latam": true
   },
   {
    "cc": "ES",
@@ -266,8 +266,8 @@
  "providers": [
   {
    "asn": "AS20326 TeraSwitch Networks Inc.",
-   "stake": 125480333,
-   "share": 0.30245497199361154
+   "stake": 130703348,
+   "share": 0.315044409252317
   },
   {
    "asn": "AS16276 OVH SAS",
@@ -291,8 +291,8 @@
   },
   {
    "asn": "AS396356 Latitude.sh",
-   "stake": 14668530,
-   "share": 0.03535669386906372
+   "stake": 14418187,
+   "share": 0.034753272882375945
   },
   {
    "asn": "AS1072 Payward, Inc.",
@@ -302,7 +302,7 @@
   {
    "asn": "AS213896 UAB Cherry Servers",
    "stake": 13366712,
-   "share": 0.032218822579173086
+   "share": 0.03221882257917309
   },
   {
    "asn": "AS59642 UAB Cherry Servers",
@@ -341,17 +341,17 @@
   }
  ],
  "latam": {
-  "validators": 6,
-  "stake": 862767,
-  "share": 0.0020795936872884937,
+  "validators": 5,
+  "stake": 773684,
+  "share": 0.0018648704737725555,
   "in_top100": 0,
   "by_country": [
    {
     "cc": "BR",
     "name": "Brazil",
-    "validators": 4,
-    "stake": 580564.334475767,
-    "share": 0.001399379213847749
+    "validators": 3,
+    "stake": 491481.519526265,
+    "share": 0.001184656000331811
    },
    {
     "cc": "AR",
@@ -431,19 +431,6 @@
     "asn": "AS20473 The Constant Company, LLC",
     "stake": 117675.578542851,
     "share": 0.00028364256777686607,
-    "commission": 5,
-    "status": "active"
-   },
-   {
-    "rank": 489,
-    "name": "mallow",
-    "website": "https://mallow.art",
-    "identity": "mALL2W6DUgDDtcyurC9v5YTF2CMMeuRwPBkf6tEoG3y",
-    "vote": "mALLoAbdQrgsnm7kWJyPrhcQcmxfT73t8DaqEkpZNd6",
-    "country": "BR",
-    "asn": "AS396356 Latitude.sh",
-    "stake": 89082.814949502,
-    "share": 0.0002147232135159381,
     "commission": 5,
     "status": "active"
    }
